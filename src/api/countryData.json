@@ -1,0 +1,60 @@
+[
+    {
+      "id": 1,
+      "countryName": "India",
+      "Capital": "New Delhi",
+      "Population": "1.4 Billion",
+      "InterestingFact": "India is known for its rich cultural heritage."
+    },
+    {
+      "id": 2,
+      "countryName": "Canada",
+      "Capital": "Ottawa",
+      "Population": "38 Million",
+      "InterestingFact": "Canada has the longest coastline in the world."
+    },
+    {
+      "id": 3,
+      "countryName": "United States",
+      "Capital": "Washington, D.C.",
+      "Population": "331 Million",
+      "InterestingFact": "The United States is the world's largest economy."
+    },
+    {
+      "id": 4,
+      "countryName": "Germany",
+      "Capital": "Berlin",
+      "Population": "83 Million",
+      "InterestingFact": "Germany is known for its engineering and automotive industry."
+    },
+    {
+      "id": 5,
+      "countryName": "Japan",
+      "Capital": "Tokyo",
+      "Population": "126 Million",
+      "InterestingFact": "Japan has one of the longest life expectancies in the world."
+    },
+    {
+      "id": 6,
+      "countryName": "Brazil",
+      "Capital": "Brasília",
+      "Population": "213 Million",
+      "InterestingFact": "Brazil is home to the Amazon Rainforest, the largest rainforest in the world."
+    },
+    {
+      "id": 7,
+      "countryName": "Australia",
+      "Capital": "Canberra",
+      "Population": "25 Million",
+      "InterestingFact": "Australia is the world's largest island and smallest continent."
+    },
+    {
+      "id": 8,
+      "countryName": "France",
+      "Capital": "Paris",
+      "Population": "67 Million",
+      "InterestingFact": "France is known for its rich cultural history, fashion, and cuisine."
+    }
+  ]
+  
+  
